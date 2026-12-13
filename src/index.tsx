@@ -7,10 +7,11 @@ import './styles.css';
 
 const domNode = document.getElementById('root') as HTMLDivElement;
 const root = createRoot(domNode);
+
 root.render(
 	<StrictMode>
 		<Analytic.Provider value={{ yandexId: 96728508, googleId: 'G-ZXWBHB1NR0' }}>
-			<BrowserRouter>
+			<BrowserRouter basename={import.meta.env.BASE_URL}>
 				<App />
 			</BrowserRouter>
 		</Analytic.Provider>
